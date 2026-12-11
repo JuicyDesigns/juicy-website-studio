@@ -1,0 +1,10 @@
+{
+  "name": "juicy-website-studio",
+  "description": "Ask for a website for any business and get an agency-quality, award-grade build. Brand, logo, colour palette and images are created in ChatGPT with ready-made prompts and pasted back; Claude does strategy, Awwwards-level research, three creative concepts, Apple-style morphing motion, build, SEO, conversion, testing, launch checks and an awards submission kit.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Juicy Designs"
+  },
+  "license": "MIT",
+  "keywords": ["website", "web design", "branding", "chatgpt", "seo", "ux", "agency", "awwwards"]
+}
