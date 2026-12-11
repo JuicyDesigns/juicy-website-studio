@@ -8,7 +8,7 @@
     {
       "name": "juicy-website-studio",
       "description": "Say \"create me a website for [any business]\". Website Studio hands brand, logo, colours and images to ChatGPT with ready-made prompts, imports them back, studies Awwwards-level references, then builds, tests and prepares an awards submission.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "source": "./plugins/juicy-website-studio",
       "author": {
         "name": "Juicy Designs"

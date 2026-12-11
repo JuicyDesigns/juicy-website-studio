@@ -13,6 +13,7 @@ MY BUSINESS: [name or working name, what it sells, country and city, languages]
 WHO IT IS FOR: [audience]
 MAIN GOAL OF THE WEBSITE: [bookings / purchases / enquiries / sign-ups / donations]
 KNOWN FACTS: [anything already supplied: founding story, awards, credentials, prices, competitors]
+SPELLING, CURRENCY AND LAW: [for example South African English, rand amounts written as R1 850, South African consumer and privacy law]
 
 Interview me ONE question at a time, asking only about gaps (maximum 10 questions): what makes us different, three competitors I admire or dislike, personality in 5 words, words and styles to avoid, where the brand will appear, and colours I love or hate. Do not invent facts; if I do not know something, mark it as unknown.
 
@@ -27,7 +28,7 @@ Then deliver, in this exact order, using these exact headings:
 Avoid clichés such as "innovative", "seamless", "passionate" and "solutions". Ask me to confirm or correct the brief before we continue.
 ```
 
-Return format Claude should expect: the headings above. Save to `brand/BRAND.md`. Note the fact register in `studio/STATE.md`; unverified claims become `[CHECK]`.
+What to tell the user to paste back: after they have told ChatGPT the brief is correct, the finished answer starting at "BRAND BRIEF" and including all the headings. Return format Claude should expect: the headings above. Save to `brand/BRAND.md`, and put unverified claims in `docs/FACTS.md` as `[CHECK]`. Note the fact register in `studio/STATE.md`; unverified claims become `[CHECK]`.
 
 ## 01b: Logo and identity (`chatgpt/01b-logo.md`)
 
@@ -41,9 +42,11 @@ Step 2: For my chosen direction, generate the logo as an image: the symbol and t
 Step 3: List the exact colours used in the logo with HEX codes, and describe clear space, minimum size and 5 things never to do with the logo.
 ```
 
-The user saves the files with these exact names into `brand/logo/`: `logo-full.png`, `logo-symbol.png`, `logo-black.png`, `logo-white.png`, `logo-square.png`. Ask ChatGPT for transparent PNG if available. After import: look at each file, check spelling and small-size legibility, make favicon and web sizes. Offer to trace a simple logo to SVG if tools exist; otherwise tell the user a vector version can be requested from a designer later.
+What to tell the user: download each image from ChatGPT (click the image, then the download arrow), then either put the files in the `brand/logo/` folder (give the full path) or drag them into this chat. Any file names are fine; Claude identifies and renames them (`logo-full`, `logo-symbol`, `logo-black`, `logo-white`, `logo-square`). Also ask them to paste ChatGPT's Step 3 text (logo colours with HEX codes, clear space, rules). Ask ChatGPT for a transparent PNG if available; if not, the white-background versions are fine for now. After import: look at each file, check spelling and small-size legibility, make favicon and web sizes. Offer to trace a simple logo to SVG if tools exist; otherwise tell the user a vector version can be requested from a designer later.
 
 ## 01c: Colour palette and fonts (`chatgpt/01c-palette-and-fonts.md`)
+
+Write this file only after the logo is imported, so the logo's HEX codes can be filled in. Describe the industry as a short noun phrase, for example "niche perfumery online shop". What to tell the user to paste back: the whole answer, from "PALETTE TABLE" to the end of "FONTS".
 
 ```
 Using the approved brand brief and logo in this conversation, create the website colour system and fonts for [brand name]. The website is a premium [industry] website with light and dark sections, a large hero, buttons, links, forms, cards and a footer, with subtle gradients or glows behind hero images. Use the colours in my logo as the starting point: [HEX codes from the logo].

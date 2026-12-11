@@ -25,7 +25,7 @@ Use the Visual Style Bible. [Subject and composition from the shot list]. [Aspec
 ```
 Refinement lines: "Keep exactly the same image but [change one thing]." "Match the lighting and framing of the previous image exactly." "Make the left third calmer for text."
 
-User saves each image into `brand/images/` using the exact file names. Check generation limits: if ChatGPT slows, continue later; the manifest tracks status.
+The user downloads each image and either puts it in `brand/images/` (give the full path) or drags it into the chat; any file name is fine, because Claude looks at each image, matches it to the manifest and renames it. Check generation limits: if ChatGPT slows, continue later; the manifest tracks status.
 
 ## Step 4: Consistency check (`ChatGPT`, upload all images)
 ```
