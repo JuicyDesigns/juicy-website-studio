@@ -33,23 +33,23 @@ What to tell the user to paste back: after they have told ChatGPT the brief is c
 ## 01b: Logo and identity (`chatgpt/01b-logo.md`)
 
 ```
-Using the confirmed brand brief in this conversation, create the logo for [brand name].
+Using the confirmed brand brief in this conversation, create the logo for [brand name]. Spelling, language and market: [for example South African English, South Africa].
 
-Step 1: Give 3 clearly different logo directions as written briefs. For each: the idea and its meaning, logo type (wordmark, lettermark, symbol plus wordmark, emblem), shapes and style, how it works as a 16 px favicon, on a dark background and in one colour. Rules: simple and geometric, maximum 2 colours, no gradients, no thin lines, recognisable in black and white at small size, and different from clichés in [industry]. Wait for me to choose.
+Part A: Give 3 clearly different logo directions as written briefs. For each: the idea and its meaning, logo type (wordmark, lettermark, symbol plus wordmark, emblem), shapes and style, how it works as a 16 px favicon, on a dark background and in one colour. Rules: simple and geometric, maximum 2 colours, no gradients, no thin lines, recognisable in black and white at small size, and different from clichés in [industry]. Wait for me to choose.
 
-Step 2: For my chosen direction, generate the logo as an image: the symbol and the name "[exact brand name, spelled exactly]" set in a clean, legible typeface, flat colours, centred on a plain white background with generous space, no shadows, no mockup. Then generate: (a) the symbol alone, (b) the full logo in solid black on white, (c) the full logo in solid white on a dark colour, (d) a square version for a favicon and social avatar. Check every image for spelling mistakes in the lettering and regenerate any that contain one.
+Part B: For my chosen direction, generate the logo as an image: the symbol and the name "[exact brand name, spelled exactly]" set in a clean, legible typeface, flat colours, centred on a plain white background with generous space, no shadows, no mockup. Then generate: (a) the symbol alone, (b) the full logo in solid black on white, (c) the full logo in solid white on a dark colour, (d) a square version for a favicon and social avatar. Check every image for spelling mistakes in the lettering and regenerate any that contain one.
 
-Step 3: List the exact colours used in the logo with HEX codes, and describe clear space, minimum size and 5 things never to do with the logo.
+Part C: List the exact colours used in the logo with HEX codes, and describe clear space, minimum size and 5 things never to do with the logo.
 ```
 
-What to tell the user: download each image from ChatGPT (click the image, then the download arrow), then either put the files in the `brand/logo/` folder (give the full path) or drag them into this chat. Any file names are fine; Claude identifies and renames them (`logo-full`, `logo-symbol`, `logo-black`, `logo-white`, `logo-square`). Also ask them to paste ChatGPT's Step 3 text (logo colours with HEX codes, clear space, rules). Ask ChatGPT for a transparent PNG if available; if not, the white-background versions are fine for now. After import: look at each file, check spelling and small-size legibility, make favicon and web sizes. Offer to trace a simple logo to SVG if tools exist; otherwise tell the user a vector version can be requested from a designer later.
+What to tell the user: download each image from ChatGPT (click the image, then the download arrow), then either put the files in the `brand/logo/` folder (give the full path) or drag them into this chat. Any file names are fine; Claude identifies and renames them (`logo-full`, `logo-symbol`, `logo-black`, `logo-white`, `logo-square`). Also ask them to paste ChatGPT's Part C text (logo colours with HEX codes, clear space, rules). Ask ChatGPT for a transparent PNG if available; if not, the white-background versions are fine for now. After import: look at each file, check spelling and small-size legibility, make favicon and web sizes. Offer to trace a simple logo to SVG if tools exist; otherwise tell the user a vector version can be requested from a designer later.
 
 ## 01c: Colour palette and fonts (`chatgpt/01c-palette-and-fonts.md`)
 
-Write this file only after the logo is imported, so the logo's HEX codes can be filled in. Describe the industry as a short noun phrase, for example "niche perfumery online shop". What to tell the user to paste back: the whole answer, from "PALETTE TABLE" to the end of "FONTS".
+Write this file only after the logo is imported, so the logo's HEX codes can be filled in. Describe the industry as a short noun phrase, for example "niche perfumery online shop". What to tell the user to paste back: the whole answer, from "PALETTE TABLE" to the end of "ALTERNATIVES".
 
 ```
-Using the approved brand brief and logo in this conversation, create the website colour system and fonts for [brand name]. The website is a premium [industry] website with light and dark sections, a large hero, buttons, links, forms, cards and a footer, with subtle gradients or glows behind hero images. Use the colours in my logo as the starting point: [HEX codes from the logo].
+Using the approved brand brief and logo in this conversation, create the website colour system and fonts for [brand name]. Spelling, language and market: [for example South African English, South Africa]. The website is a premium [industry] website with light and dark sections, a large hero, buttons, links, forms, cards and a footer, with subtle gradients or glows behind hero images. Use the colours in my logo as the starting point: [HEX codes from the logo].
 
 Answer in EXACTLY this format and nothing else.
 
@@ -71,7 +71,7 @@ Two Google Fonts (a heading font and a body font) with weights, the personality 
 ## ALTERNATIVES
 Two shorter alternative palettes in the same CSS format.
 
-Before answering, ask me ONE clarifying question if anything important is missing.
+If anything important is missing, ask me ONE clarifying question BEFORE you answer. Once you answer, the answer must contain only the sections above, in this format.
 ```
 
 Import steps for Claude:
